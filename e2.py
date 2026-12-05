@@ -13,3 +13,4 @@ for fruit in fruits:
     if fruit.startswith("m"):
         print(f"Favorite: {fruit}")
 
+print("Hello, World!")
