@@ -13,6 +13,3 @@ for fruit in fruits:
     if fruit.startswith("m"):
         print(f"Favorite: {fruit}")
 
-# Math
-print(f"Square root of 144: {math.sqrt(144)}")
-print(greet(info["name"]))   
